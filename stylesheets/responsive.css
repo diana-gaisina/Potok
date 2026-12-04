@@ -243,4 +243,42 @@
     line-height: 1.2;
     padding-right: 4.375vw;
 }
+.gentle {
+    width: 92.5%;
+    aspect-ratio: 296 / 400;
+    margin: 3.75vw auto 0;
+    border-radius: 3.4vw;
+}
+.gentle h2 {
+    left: 63.96%;
+    top: 1.41%;
+    font-size: 4.33vw;
+    line-height: normal;
+}
+.gentle .wash-left {
+    width: 90%;
+    height: 31.9%;
+    left: 4.7%;
+    top: 23.8%;
+}
+.gentle .wash-right {
+    width: 90%;
+    height: 31.9%;
+    left: 4.7%;
+    top: 68.3%;
+}
+.gentle .hand-left {
+    content: url("images/hand-left-mobile.png");
+    width: 69.4%;
+    height: auto;
+    left: 18%;
+    top: 8.6%;
+}
+.gentle .hand-right {
+    content: url("images/hand-right-mobile.png");
+    width: 60.8%;
+    height: auto;
+    left: 24.6%;
+    top: 57.7%;
+}
 }

@@ -299,10 +299,10 @@ body {
 }
 .gentle h2 {
     position: absolute;
-    left: 63.962%;
+    left: 65%;
     top: 4.626%;
     font-family: "Inter", sans-serif;
-    font-size: 4.4444vw;
+    font-size: 4.44vw;
     font-weight: 600;
     line-height: 1;
     white-space: nowrap;
@@ -311,25 +311,27 @@ body {
     position: absolute;
     height: auto;
 }
+
 .wash-left {
-    width: 49.4152%;
-    left: 0.8772%;
-    top: 44.8399%;
+    width: 47%;
+    left: 2%;
+    top: 45.8%;
 }
+
 .wash-right {
-    width: 49.4152%;
-    left: 49.7807%;
-    top: 44.8399%;
+    width: 47%;
+    left: 51%;
+    top: 45.8%;
 }
+
 .hand-left {
-    width: 35.2018%;
-    left: 11.1842%;
-    top: 18.6833%;
+    width: 37.5%;
+    left: 8.8%;
+    top: 18%;
 }
+
 .hand-right {
-    width: 32.7178%;
-    left: 61.2573%;
-    top: 26.5125%;
+    width: 32.7%;
+    left: 61.2%;
+    top: 27.4%;
 }
-
-
