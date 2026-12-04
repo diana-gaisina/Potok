@@ -10,43 +10,42 @@ body {
 }
 .dot-left {
     position: absolute;
-    left: 36px;
-    top: 26px;
-    width: 66px;
-    height: 66px;
-    background-color: #60769D;
+    width: 4.5833%;
+    aspect-ratio: 1 / 1;
+    top: 4.4218%;
+    left: 2.5%;
+    background: #60769D;
     border-radius: 50%;
 }
+
 .dot-right {
     position: absolute;
-    right: 36px;
-    top: 26px;
-    width: 66px;
-    height: 66px;
-    background-color: #60769D;
+    width: 4.5833%;
+    aspect-ratio: 1 / 1;
+    top: 4.4218%;
+    right: 2.5%;
+    background: #60769D;
     border-radius: 50%;
 }
 .logo {
     position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    top: 17px;
-    font-family: "Old Soviet";
-    font-size: 130px;
+    font-family: "Old Soviet", serif;
     font-weight: 400;
-    line-height: 151px;
+    font-size: 9.0278vw;
+    line-height: 1.1615;
+    left: 35.4167%;
+    top: 2.8912%;
 }
 .subtitle {
     position: absolute;
-    left: 50%;
-    transform: translateX(-50%);
-    top: 160px;
-    width: 483px;
     font-family: "Inter", sans-serif;
-    font-size: 48px;
     font-weight: 600;
+    font-size: 3.3333vw;
     line-height: 99%;
     text-align: center;
+    width: 33.5417%;
+    left: 34.0972%;
+    top: 27.2109%;
 }
 .letters span {
     position: absolute;
@@ -197,6 +196,73 @@ body {
 .should-answer span:nth-child(17) {
     left: 87.9153%;
     top: 57.4558%;
+}
+/*а вдруг*/
+.what-if span:nth-child(1) {
+    left: 5.3063%;
+    top: 77.3980%;
+}
+.what-if span:nth-child(2) {
+    left: 1.6667%;
+    top: 86.4796%;
+}
+.what-if span:nth-child(3) {
+    left: 6.5278%;
+    top: 88.6054%;
+}
+.what-if span:nth-child(4) {
+    left: 10.8451%;
+    top: 87.0136%;
+}
+.what-if span:nth-child(5) {
+    left: 16.7361%;
+    top: 87.0748%;
+}
+.what-if span:nth-child(6) {
+    left: 22.9167%;
+    top: 90.3061%;
+}
+/*а если бы*/
+.if-only span:nth-child(1) {
+    left: 28.9583%;
+    top: 74.4898%;
+}
+.if-only span:nth-child(2) {
+    left: 35.4465%;
+    top: 77.7194%;
+}
+.if-only span:nth-child(3) {
+    left: 39.8778%;
+    top: 80.0102%;
+}
+.if-only span:nth-child(4) {
+    left: 43.4479%;
+    top: 75.3793%;
+}
+.if-only span:nth-child(5) {
+    left: 50.0056%;
+    top: 78.2296%;
+}
+.if-only span:nth-child(6) {
+    left: 55.8611%;
+    top: 80.8997%;
+}
+.if-only span:nth-child(7) {
+    left: 62.1917%;
+    top: 82.8588%;
+}
+/*зря*/
+.regret span:nth-child(1) {
+    left: 83.0090%;
+    top: 76.8639%;
+}
+.regret span:nth-child(2) {
+    left: 86.9653%;
+    top: 80.9592%;
+}
+.regret span:nth-child(3) {
+    left: 92.0292%;
+    top: 80.6037%;
 }
 body {
     min-height: 200vh;

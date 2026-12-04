@@ -1,0 +1,237 @@
+@media (max-width: 430px) {
+    .intro {
+        aspect-ratio: 320 / 172;
+    }
+    .dot-left {
+        left: 1.8656%;
+        top: 2.4826%;
+        width: 4.5844%;
+    }
+    .dot-right {
+        right: 1.8156%;
+        top: 2.4826%;
+        width: 4.5844%;
+    }
+    .logo {
+    left: 23.4938%;
+    top: 23.8372%;
+    font-size: 15.375vw;
+}
+    .subtitle {
+    left: 21.25%;
+    top: 56%;
+    width: 57.05%;
+    font-size: 5.625vw;
+}
+/*опять*/
+.again span:nth-child(1) {
+    left: 4.2656%;
+    top: 10.2558%;
+}
+.again span:nth-child(2) {
+    left: 8.5031%;
+    top: 6.7849%;
+}
+.again span:nth-child(3) {
+    left: 11.7719%;
+    top: 2.4826%;
+}
+.again span:nth-child(4) {
+    left: 16.8375%;
+    top: 3.2907%;
+}
+.again span:nth-child(5) {
+    left: 22.5313%;
+    top: 5.7151%;
+}
+/*не так*/
+.not-right span:nth-child(1) {
+    left: 13.6000%;
+    top: 11.9070%;
+}
+.not-right span:nth-child(2) {
+    left: 17.5563%;
+    top: 13.1163%;
+}
+.not-right span:nth-child(3) {
+    left: 23.8875%;
+    top: 14.1977%;
+}
+.not-right span:nth-child(4) {
+    left: 26.1031%;
+    top: 15.9477%;
+}
+.not-right span:nth-child(5) {
+    left: 30.3750%;
+    top: 15.4070%;
+}
+/*сомнения*/
+.doubts span:nth-child(1) {
+    left: 68.5344%;
+    top: 10.9128%;
+}
+.doubts span:nth-child(2) {
+    left: 71.1563%;
+    top: 15.6686%;
+}
+.doubts span:nth-child(3) {
+    left: 74.7719%;
+    top: 14.3256%;
+}
+.doubts span:nth-child(4) {
+    left: 80.3094%;
+    top: 15.2674%;
+}
+.doubts span:nth-child(5) {
+    left: 82.8438%;
+    top: 19.8488%;
+}
+.doubts span:nth-child(6) {
+    left: 87.2750%;
+    top: 23.3488%;
+}
+.doubts span:nth-child(7) {
+    left: 90.4375%;
+    top: 29.0058%;
+}
+.doubts span:nth-child(8) {
+    left: 97.0844%;
+    top: 29.0058%;
+}
+/*надо было ответить*/
+.should-answer span:nth-child(1) {
+    left: 1.3875%;
+    top: 45.3372%;
+}
+.should-answer span:nth-child(2) {
+    left: 6.4531%;
+    top: 47.4942%;
+}
+.should-answer span:nth-child(3) {
+    left: 12.9406%;
+    top: 47.4942%;
+}
+.should-answer span:nth-child(4) {
+    left: 17.5312%;
+    top: 47.4942%;
+}
+.should-answer span:nth-child(5) {
+    left: 6.1344%;
+    top: 61.0174%;
+}
+.should-answer span:nth-child(6) {
+    left: 11.5875%;
+    top: 59.5349%;
+}
+.should-answer span:nth-child(7) {
+    left: 16.4187%;
+    top: 62.3663%;
+}
+.should-answer span:nth-child(8) {
+    left: 21.0094%;
+    top: 63.1686%;
+}
+.should-answer span:nth-child(9) {
+    left: 54.4000%;
+    top: 76.4012%;
+}
+.should-answer span:nth-child(10) {
+    left: 59.1469%;
+    top: 78.8256%;
+}
+.should-answer span:nth-child(11) {
+    left: 65.3188%;
+    top: 78.8256%;
+}
+.should-answer span:nth-child(12) {
+    left: 69.9062%;
+    top: 80.1744%;
+}
+.should-answer span:nth-child(13) {
+    left: 74.1813%;
+    top: 77.8837%;
+}
+.should-answer span:nth-child(14) {
+    left: 78.6094%;
+    top: 80.1744%;
+}
+.should-answer span:nth-child(15) {
+    left: 84.4656%;
+    top: 81.2500%;
+}
+.should-answer span:nth-child(16) {
+    left: 89.3719%;
+    top: 82.0581%;
+}
+.should-answer span:nth-child(17) {
+    left: 93.8031%;
+    top: 82.3314%;
+}
+/*зря*/
+.regret span:nth-child(1) {
+    left: 77.8656%;
+    top: 58.0465%;
+}
+.regret span:nth-child(2) {
+    left: 81.8219%;
+    top: 61.1453%;
+}
+.regret span:nth-child(3) {
+    left: 86.8875%;
+    top: 60.8779%;
+}
+/*а вдруг*/
+.what-if span:nth-child(1) {
+    left: 5.5063%;
+    top: 74.4186%;
+}
+.what-if span:nth-child(2) {
+    left: 1.8656%;
+    top: 81.2849%;
+}
+.what-if span:nth-child(3) {
+    left: 6.7281%;
+    top: 82.8953%;
+}
+.what-if span:nth-child(4) {
+    left: 11.0438%;
+    top: 81.6919%;
+}
+.what-if span:nth-child(5) {
+    left: 16.9344%;
+    top: 81.7384%;
+}
+.what-if span:nth-child(6) {
+    left: 23.1156%;
+    top: 84.1802%;
+}
+/*а если бы*/
+.if-only span:nth-child(1) {
+    left: 30.4000%;
+    top: 85.3314%;
+}
+.if-only span:nth-child(2) {
+    left: 36.8875%;
+    top: 87.7733%;
+}
+.if-only span:nth-child(3) {
+    left: 41.3188%;
+    top: 89.5116%;
+}
+.if-only span:nth-child(4) {
+    left: 44.9594%;
+    top: 86.0058%;
+}
+.if-only span:nth-child(5) {
+    left: 51.4469%;
+    top: 88.1628%;
+}
+.if-only span:nth-child(6) {
+    left: 57.3031%;
+    top: 90.1802%;
+}
+.if-only span:nth-child(7) {
+    left: 63.6313%;
+    top: 91.6628%;
+}
+}
