@@ -234,4 +234,13 @@
     left: 63.6313%;
     top: 91.6628%;
 }
+.marquee {
+    height: 9vw;
+    margin-top: 2vw;
+}
+.marquee-track span {
+    font-size: 7.25vw;
+    line-height: 1.2;
+    padding-right: 4.375vw;
+}
 }

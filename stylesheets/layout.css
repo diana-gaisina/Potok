@@ -1,12 +1,13 @@
 body {
     background-color: #F3F0E8;
     color: #292B2D;
+    overflow-x: hidden;
 }
 .intro {
     width: 100%;
     aspect-ratio: 1440 / 588;
     position: relative;
-    overflow: hidden;
+    overflow: visible;
 }
 .dot-left {
     position: absolute;
@@ -266,6 +267,69 @@ body {
 }
 body {
     min-height: 200vh;
+}
+.marquee {
+    width: 100%;
+    height: 4.7222vw;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+}
+.marquee-track {
+    display: flex;
+    width: max-content;
+    flex-shrink: 0;
+}
+.marquee-track span {
+    flex-shrink: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 3.3333vw;
+    font-weight: 400;
+    white-space: nowrap;
+    padding-right: 2.3611vw;
+}
+ .gentle {
+    position: relative;
+    width: 95%;
+    aspect-ratio: 1368 / 562;
+    margin: 1.3889vw auto 0;
+    background: #60769D;
+    border-radius: 3.4722vw;
+    overflow: hidden;
+}
+.gentle h2 {
+    position: absolute;
+    left: 63.962%;
+    top: 4.626%;
+    font-family: "Inter", sans-serif;
+    font-size: 4.4444vw;
+    font-weight: 600;
+    line-height: 1;
+    white-space: nowrap;
+}
+.gentle img {
+    position: absolute;
+    height: auto;
+}
+.wash-left {
+    width: 49.4152%;
+    left: 0.8772%;
+    top: 44.8399%;
+}
+.wash-right {
+    width: 49.4152%;
+    left: 49.7807%;
+    top: 44.8399%;
+}
+.hand-left {
+    width: 35.2018%;
+    left: 11.1842%;
+    top: 18.6833%;
+}
+.hand-right {
+    width: 32.7178%;
+    left: 61.2573%;
+    top: 26.5125%;
 }
 
 

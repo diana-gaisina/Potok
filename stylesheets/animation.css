@@ -16,3 +16,14 @@
         );
     }
 }
+.marquee-track {
+    animation: marquee-move 18s linear infinite;
+}
+@keyframes marquee-move {
+    from {
+        transform: translateX(0);
+    }
+    to {
+        transform: translateX(-50%);
+    }
+}
