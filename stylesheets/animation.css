@@ -1,0 +1,18 @@
+.letters span {
+    animation: drift linear both;
+    animation-timeline: scroll(root block);
+    animation-range: 0px 150px;
+}
+
+@keyframes drift {
+    from {
+        transform: translate(0, 0);
+    }
+
+    to {
+        transform: translate(
+            random(element-scoped, -45px, 45px),
+            random(element-scoped, -40px, 40px)
+        );
+    }
+}

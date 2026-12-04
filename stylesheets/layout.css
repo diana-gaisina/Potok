@@ -1,0 +1,210 @@
+body {
+    background-color: #F3F0E8;
+    color: #292B2D;
+}
+.intro {
+    width: 100%;
+    aspect-ratio: 1440 / 588;
+    position: relative;
+    overflow: hidden;
+}
+.dot-left {
+    position: absolute;
+    left: 36px;
+    top: 26px;
+    width: 66px;
+    height: 66px;
+    background-color: #60769D;
+    border-radius: 50%;
+}
+.dot-right {
+    position: absolute;
+    right: 36px;
+    top: 26px;
+    width: 66px;
+    height: 66px;
+    background-color: #60769D;
+    border-radius: 50%;
+}
+.logo {
+    position: absolute;
+    font-family: "Old Soviet";
+    font-weight: normal;
+}
+.logo {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 17px;
+    font-family: "Old Soviet";
+    font-size: 130px;
+    font-weight: 400;
+    line-height: 151px;
+}
+.subtitle {
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 160px;
+    width: 483px;
+    font-family: "Inter", sans-serif;
+    font-size: 48px;
+    font-weight: 600;
+    line-height: 99%;
+    text-align: center;
+}
+.letters span {
+    position: absolute;
+    font-family: "Inter", sans-serif;
+    font-size: 3.3333vw;
+    font-weight: 600;
+}
+/*опять*/
+.again span:nth-child(1) {
+    left: 5.5556%;
+    top: 15.8163%;
+}
+.again span:nth-child(2) {
+    left: 9.7917%;
+    top: 11.2245%;
+}
+.again span:nth-child(3) {
+    left: 13.0611%;
+    top: 5.5374%;
+}
+.again span:nth-child(4) {
+    left: 18.125%;
+    top: 6.6071%;
+}
+.again span:nth-child(5) {
+    left: 23.8215%;
+    top: 9.8112%;
+}
+/*сомнения*/
+.doubts span:nth-child(1) {
+    left: 69.0972%;
+    top: 4.5918%;
+}
+.doubts span:nth-child(2) {
+    left: 71.7201%;
+    top: 10.8793%;
+}
+.doubts span:nth-child(3) {
+    left: 75.3368%;
+    top: 9.0986%;
+}
+.doubts span:nth-child(4) {
+    left: 80.8757%;
+    top: 10.3452%;
+}
+.doubts span:nth-child(5) {
+    left: 83.4076%;
+    top: 16.3997%;
+}
+.doubts span:nth-child(6) {
+    left: 87.8389%;
+    top: 21.0289%;
+}
+.doubts span:nth-child(7) {
+    left: 91.0042%;
+    top: 28.5085%;
+}
+.doubts span:nth-child(8) {
+    left: 97.65%;
+    top: 28.5085%;
+}
+/*нетак*/
+.not-right span:nth-child(1) {
+    left: 13.6701%;
+    top: 24.398%;
+}
+.not-right span:nth-child(2) {
+    left: 17.6264%;
+    top: 26.0017%;
+}
+.not-right span:nth-child(3) {
+    left: 23.9569%;
+    top: 27.4252%;
+}
+.not-right span:nth-child(4) {
+    left: 26.1729%;
+    top: 29.7398%;
+}
+.not-right span:nth-child(5) {
+    left: 30.4451%;
+    top: 29.0272%;
+}
+/*надо было ответить*/
+.should-answer span:nth-child(1) {
+    left: 3.0556%;
+    top: 48.6395%;
+}
+.should-answer span:nth-child(2) {
+    left: 8.1194%;
+    top: 51.4881%;
+}
+.should-answer span:nth-child(3) {
+    left: 14.6076%;
+    top: 51.4881%;
+}
+.should-answer span:nth-child(4) {
+    left: 19.1972%;
+    top: 51.4881%;
+}
+.should-answer span:nth-child(5) {
+    left: 26.6347%;
+    top: 54.3367%;
+}
+.should-answer span:nth-child(6) {
+    left: 32.3326%;
+    top: 52.3793%;
+}
+.should-answer span:nth-child(7) {
+    left: 36.9215%;
+    top: 56.1173%;
+}
+.should-answer span:nth-child(8) {
+    left: 41.5111%;
+    top: 57.1854%;
+}
+.should-answer span:nth-child(9) {
+    left: 48.5097%;
+    top: 49.6207%;
+}
+.should-answer span:nth-child(10) {
+    left: 53.2576%;
+    top: 52.8248%;
+}
+.should-answer span:nth-child(11) {
+    left: 59.4285%;
+    top: 52.8248%;
+}
+.should-answer span:nth-child(12) {
+    left: 64.0187%;
+    top: 54.6054%;
+}
+.should-answer span:nth-child(13) {
+    left: 68.2910%;
+    top: 51.5799%;
+}
+.should-answer span:nth-child(14) {
+    left: 72.7222%;
+    top: 54.6054%;
+}
+.should-answer span:nth-child(15) {
+    left: 78.5778%;
+    top: 56.0306%;
+}
+.should-answer span:nth-child(16) {
+    left: 83.4840%;
+    top: 57.0986%;
+}
+.should-answer span:nth-child(17) {
+    left: 87.9153%;
+    top: 57.4558%;
+}
+body {
+    min-height: 200vh;
+}
+
+
