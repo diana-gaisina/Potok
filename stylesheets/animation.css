@@ -37,6 +37,29 @@
         transform: translateY(-50%);
     }
 }
+.regulator-one .circle,
+.regulator-two .circle {
+    transition: transform 0.8s ease;
+}
+/*поворот регуляторов*/
+.regulator-toggle:checked ~ .circle {
+    transform: rotate(90deg);
+}
+/*эмоциональный вес*/
+.regulator-one .circle-text {
+    transition: font-weight 0.8s ease, letter-spacing 0.8s ease;
+}
+.regulator-one .regulator-toggle:checked ~ .circle-text {
+    font-weight: 700;
+    letter-spacing: -2px;
+}
+/*пустота допускается*/
+.regulator-two .circle-text {
+    transition: opacity 0.8s ease;
+}
+.regulator-two .regulator-toggle:checked ~ .circle-text {
+    opacity: 0;
+}
 /* быстрая стирка ----------------- */
 .doubt span,
 .insecurity span {
@@ -73,8 +96,7 @@
     animation-direction: alternate-reverse;
     animation-duration: 0.7s;
 }
-.quick:has(.start:hover) .doubt span,
-.quick:has(.start:hover) .insecurity span {
+#start-toggle:checked ~ .drum span {
     animation-play-state: paused;
 }
 /* Отжим буквы А */
@@ -112,7 +134,7 @@
         transform: translate(-0.5vw, -0.5vw);
     }
 }
-/*отпусти лишнее */
+/*отпусти лишнее*/
 .release span {
     transition: opacity 0.5s;
 }
@@ -124,11 +146,13 @@
 }
 /*телефон*/
 @media (hover: none) {
-    .release:active span {
+    .release-toggle:checked ~ p span {
         opacity: 0;
     }
 }
-/*возможна потеря первоначальной формы* бегущая строка/
+.release-toggle:focus-visible:checked ~ p span {
+    opacity: 0;
+}
 .finish-track {
     animation: finish-scroll 15s infinite linear;
 }
@@ -140,11 +164,15 @@
         transform: translateX(-50%);
     }
 }
-/*перемещение букв*/
-.if-letters span:not(:first-child),
-.why-letters span:not(:first-child),
-.reason-letters span:not(:first-child) {
-    animation: drift linear both;
-    animation-timeline: scroll(root block);
-    animation-range: calc(100% - 800px) 100%;
+.finish-track {
+    animation: finish-scroll 15s infinite linear;
+}
+@keyframes finish-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+
 }

@@ -103,10 +103,10 @@
 
     <section class="gentle">
         <h2>0/1 бережный</h2>
-        <img class="wash-left" src="stylesheets/images/wash.png">
-        <img class="wash-right" src="stylesheets/images/wash.png">
-        <img class="hand-left" src="stylesheets/images/hand-left.png">
-        <img class="hand-right" src="stylesheets/images/hand-right.png">
+        <img class="wash-left" src="stylesheets/images/wash.png" alt="">
+        <img class="wash-right" src="stylesheets/images/wash.png" alt="">
+        <img class="hand-left" src="stylesheets/images/hand-left.png" alt="">
+        <img class="hand-right" src="stylesheets/images/hand-right.png" alt="">
     </section>
 
     <section class="daily">
@@ -129,6 +129,8 @@
         </div>
         <div class="regulators">
             <div class="regulator-one">
+                <input type="checkbox" class="regulator-toggle"
+                aria-label="Эмоциональный вес">
                 <div class="circle">
                     <div class="arrow-right"></div>
                 </div>
@@ -145,6 +147,8 @@
                 </svg>
             </div>
             <div class="regulator-two">
+                <input type="checkbox" class="regulator-toggle"
+                aria-label="Пустота допускается">
                 <div class="circle">
                     <div class="arrow-down"></div>
                 </div>
@@ -165,6 +169,10 @@
     <section class="quick">
         <h2>0/3 быстрая</h2>
         <div class="machine">
+            <input type="checkbox" id="start-toggle" class="start-toggle" aria-label="Приостановить стирку">
+            <label for="start-toggle">
+                <img class="start" src="stylesheets/images/start.svg" alt="Пуск">
+        </label>
             <div class="foot-left"></div>
             <div class="foot-right"></div>
             <div class="machine-body"></div>
@@ -211,7 +219,6 @@
                 </div>
             </div>
             <div class="door-handle"></div>
-            <img class="start" src="stylesheets/images/start.svg" alt="Пуск">
         </div>
     </section>
 
@@ -222,6 +229,7 @@
         <p>А</p>
     </div>
     <div class="release">
+        <input type="checkbox" class="release-toggle" aria-label="Отпусти лишнее">
         <p>отпусти<br><span>лишнее</span></p>
     </div>
     <div class="refresh">

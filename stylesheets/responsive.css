@@ -326,20 +326,6 @@
     width: 1.3vw;
 }
 }
-/* Анимация регуляторов на телефоне сделал ИИ*/
-@media (hover: none) {
-    .regulator-one:active .circle,
-    .regulator-two:active .circle {
-        transform: rotate(90deg);
-    }
-    .regulator-one:active .circle-text {
-        font-weight: 700;
-        letter-spacing: -2px;
-    }
-    .regulator-two:active .circle-text {
-        opacity: 0;
-    }
-}
 /* 0/4 отжим */
 @media screen and (max-width: 430px) {
     .spin {
@@ -396,39 +382,21 @@
         width: 13.2%;
         top: 28.7%;
     }
-   .finish-marquee p {
-    font-size: 7.25vw;
-}
-/*смещение содержимого финального блока*/
-.finish > :not(.finish-marquee) {
-    margin-top: 2.5vw;
-}
-.finish-title,
-.finish-circle-left,
-.finish-circle-right {
-    margin-top: 0;
-    margin-bottom: -2.5vw;
-}
-.if-letters span,
-.why-letters span,
-.reason-letters span {
-    margin-top: 2.5vw;
-}
-/* Перемещение букв на телефоне сделал ИИ*/
-.if-letters span:not(:first-child),
-.why-letters span:not(:first-child),
-.reason-letters span:not(:first-child) {
-    animation-name: mobile-drift;
-}
-@keyframes mobile-drift {
-    from {
-        transform: translate(0, 0);
+        /*aинальный блок*/
+    .finish {
+        margin-top: 6vw;
+        overflow: visible;
     }
-    to {
-        transform: translate(
-            random(element-scoped, -2vw, 2vw),
-            random(element-scoped, -2vw, 2vw)
-        );
+    .finish-marquee {
+        top: -4vw;
     }
-}
+    .finish-marquee p {
+        font-size: 7.3vw;
+    }
+    /* Отключение анимации букв на телефоне */
+    .if-letters span:not(:first-child),
+    .why-letters span:not(:first-child),
+    .reason-letters span:not(:first-child) {
+        animation: none;
+    }
 }
