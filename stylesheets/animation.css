@@ -3,12 +3,10 @@
     animation-timeline: scroll(root block);
     animation-range: 0px 150px;
 }
-
 @keyframes drift {
     from {
         transform: translate(0, 0);
     }
-
     to {
         transform: translate(
             random(element-scoped, -45px, 45px),
@@ -26,4 +24,127 @@
     to {
         transform: translateX(-50%);
     }
+}
+/*ежедневной стирка------------------ */
+.moving-text {
+    animation: washing 6s linear infinite;
+}
+@keyframes washing {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-50%);
+    }
+}
+/* быстрая стирка ----------------- */
+.doubt span,
+.insecurity span {
+    animation: quick-wash 1s infinite alternate;
+}
+@keyframes quick-wash {
+    0% {
+        translate: 0 0;
+        opacity: 1;
+    }
+    25% {
+        translate: -1vw 2vw;
+        opacity: 0.7;
+    }
+    50% {
+        translate: 2vw -1vw;
+        opacity: 0.3;
+    }
+    75% {
+        translate: -2vw -1vw;
+        opacity: 0.8;
+    }
+    100% {
+        translate: 1vw 2vw;
+        opacity: 1;
+    }
+}
+.doubt span:nth-child(2n),
+.insecurity span:nth-child(2n) {
+    animation-delay: -0.5s;
+}
+.doubt span:nth-child(3n),
+.insecurity span:nth-child(3n) {
+    animation-direction: alternate-reverse;
+    animation-duration: 0.7s;
+}
+.quick:has(.start:hover) .doubt span,
+.quick:has(.start:hover) .insecurity span {
+    animation-play-state: paused;
+}
+/* Отжим буквы А */
+.spin-letter p {
+    animation: thin 2s infinite alternate;
+}
+@keyframes thin {
+    0% {
+        font-weight: 700;
+    }
+    100% {
+        font-weight: 100;
+    }
+}
+.spin-dots span {
+    animation: shake-dots 0.8s infinite;
+}
+.spin-dots span:nth-child(2) {
+    animation-delay: -0.3s;
+}
+.spin-dots span:nth-child(3) {
+    animation-delay: -0.6s;
+}
+@keyframes shake-dots {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+    25% {
+        transform: translate(-0.5vw, 0.5vw);
+    }
+    50% {
+        transform: translate(0.5vw, -0.5vw);
+    }
+    75% {
+        transform: translate(-0.5vw, -0.5vw);
+    }
+}
+/*отпусти лишнее */
+.release span {
+    transition: opacity 0.5s;
+}
+/*компьютер*/
+@media (hover: hover) {
+    .release:hover span {
+        opacity: 0;
+    }
+}
+/*телефон*/
+@media (hover: none) {
+    .release:active span {
+        opacity: 0;
+    }
+}
+/*возможна потеря первоначальной формы* бегущая строка/
+.finish-track {
+    animation: finish-scroll 15s infinite linear;
+}
+@keyframes finish-scroll {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+/*перемещение букв*/
+.if-letters span:not(:first-child),
+.why-letters span:not(:first-child),
+.reason-letters span:not(:first-child) {
+    animation: drift linear both;
+    animation-timeline: scroll(root block);
+    animation-range: calc(100% - 800px) 100%;
 }

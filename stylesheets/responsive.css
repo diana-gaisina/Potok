@@ -340,3 +340,95 @@
         opacity: 0;
     }
 }
+/* 0/4 отжим */
+@media screen and (max-width: 430px) {
+    .spin {
+        width: 92.5%;
+        aspect-ratio: 264 / 486;
+        margin: 4.5vw auto 0;
+    }
+    .spin h2 {
+        top: 0;
+        left: 0;
+        font-size: 4.4vw;
+    }
+    .spin-letter {
+        width: 100%;
+        height: 58.2%;
+        top: 4%;
+        left: 0;
+        border-radius: 5.6vw;
+    }
+    .spin-letter p {
+        font-size: 92vw;
+    }
+    .release {
+        width: 48.5%;
+        height: 18.1%;
+        top: 63.6%;
+        left: 0;
+        border-radius: 4.2vw;
+    }
+    .release p {
+        font-size: 9.5vw;
+        left: 8.5%;
+        top: 22%;
+    }
+    .refresh {
+        width: 48.5%;
+        height: 18.1%;
+        top: 63.6%;
+        right: 0;
+        border-radius: 4.2vw;
+    }
+    .refresh p {
+        font-size: 9.5vw;
+        left: 9.8%;
+        top: 22%;
+    }
+    .spin-dots {
+        width: 100%;
+        height: 16.9%;
+        bottom: 0;
+        border-radius: 8.5vw;
+    }
+    .spin-dots span {
+        width: 13.2%;
+        top: 28.7%;
+    }
+   .finish-marquee p {
+    font-size: 7.25vw;
+}
+/*смещение содержимого финального блока*/
+.finish > :not(.finish-marquee) {
+    margin-top: 2.5vw;
+}
+.finish-title,
+.finish-circle-left,
+.finish-circle-right {
+    margin-top: 0;
+    margin-bottom: -2.5vw;
+}
+.if-letters span,
+.why-letters span,
+.reason-letters span {
+    margin-top: 2.5vw;
+}
+/* Перемещение букв на телефоне сделал ИИ*/
+.if-letters span:not(:first-child),
+.why-letters span:not(:first-child),
+.reason-letters span:not(:first-child) {
+    animation-name: mobile-drift;
+}
+@keyframes mobile-drift {
+    from {
+        transform: translate(0, 0);
+    }
+    to {
+        transform: translate(
+            random(element-scoped, -2vw, 2vw),
+            random(element-scoped, -2vw, 2vw)
+        );
+    }
+}
+}

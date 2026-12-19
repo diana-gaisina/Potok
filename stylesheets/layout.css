@@ -730,3 +730,328 @@ body {
     top: 51.4%;
     transform: rotate(0deg);
 }
+/*0/4 отжим ---------------------*/
+
+.spin {
+    position: relative;
+    width: 95%;
+    aspect-ratio: 1368 / 996;
+    margin: 0 auto;
+}
+.spin h2 {
+    position: absolute;
+    top: -0.4%;
+    left: 0.7%;
+    font-family: "Inter", sans-serif;
+    font-size: 4.4vw;
+    font-weight: 600;
+    line-height: 1;
+    color: #292B2D;
+}
+/*А*/
+.spin-letter {
+    position: absolute;
+    width: 61.2%;
+    height: 90.3%;
+    left: 0;
+    top: 9.7%;
+    background: #60769D;
+    border-radius: 3.5vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+.spin-letter p {
+    font-family: "Inter", sans-serif;
+    font-size: 57.8vw;
+    font-weight: 700;
+    line-height: 1;
+    color: #F3F0E8;
+}
+/*отпусти лишнее*/
+.release {
+    position: absolute;
+    width: 37%;
+    height: 34.3%;
+    right: 0;
+    top: 9.7%;
+    background: #319DDB;
+    border-radius: 3.5vw;
+    overflow: hidden;
+}
+.release p {
+    position: absolute;
+    left: 8.5%;
+    top: 18.7%;
+    font-family: "Inter", sans-serif;
+    font-size: 7.4vw;
+    font-weight: 500;
+    line-height: 1;
+    color: #F3F0E8;
+}
+/*освежи голову*/
+.refresh {
+    position: absolute;
+    width: 36.6%;
+    height: 34.3%;
+    right: 0;
+    top: 47.1%;
+    background: #319DDB;
+    border-radius: 3.5vw;
+    overflow: hidden;
+}
+.refresh p {
+    position: absolute;
+    left: 9.8%;
+    top: 18.7%;
+    font-family: "Inter", sans-serif;
+    font-size: 7.4vw;
+    font-weight: 500;
+    line-height: 1;
+    color: #F3F0E8;
+}
+/*ижний блок с кружками*/
+.spin-dots {
+    position: absolute;
+    width: 36.6%;
+    height: 15.6%;
+    right: 0;
+    bottom: 0;
+    background: #319DDB;
+    border-radius: 3.5vw;
+}
+.spin-dots span {
+    position: absolute;
+    width: 13.2%;
+    aspect-ratio: 1 / 1;
+    top: 29%;
+    background: #F3F0E8;
+    border-radius: 50%;
+}
+.spin-dots span:nth-child(1) {
+    left: 14.4%;
+}
+.spin-dots span:nth-child(2) {
+    left: 43.5%;
+}
+.spin-dots span:nth-child(3) {
+    left: 72.7%;
+}
+/*процесс завершен-----------*/
+.finish {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1440 / 1033;
+    margin: 2.4vw auto 0;
+    overflow: hidden;
+}
+/*бегущая строка*/
+.finish-marquee {
+    position: absolute;
+    top: 1%;
+    width: 100%;
+    overflow: hidden;
+}
+.finish-track {
+    display: flex;
+    width: max-content;
+}
+.finish-marquee p {
+    flex-shrink: 0;
+    font-family: "Inter", sans-serif;
+    font-size: 3.3vw;
+    font-weight: 400;
+    line-height: 1.2;
+    white-space: nowrap;
+    color: #292B2D;
+    margin: 0;
+}
+/*верёвка*/
+.rope {
+    position: absolute;
+    width: 100%;
+    height: 0.7vw;
+    top: 10.8%;
+    background: #292B2D;
+}
+/*носки*/
+.sock-left,
+.sock-right {
+    position: absolute;
+    width: 12.5%;
+    height: auto;
+    top: 11.5%;
+    transform-origin: top center;
+}
+.sock-left {
+    left: 1.5%;
+    transform: rotate(0deg);
+}
+.sock-right {
+    right: 6%;
+    transform: rotate(-15deg) scaleX(-1);
+}
+/*буквы под прищепками -----------------------------*/
+/*а если*/
+.if-letters span,
+.why-letters span,
+.reason-letters span {
+    position: absolute;
+    font-family: "Inter", sans-serif;
+    font-size: 7.4vw;
+    font-weight: 600;
+    line-height: 1.355;
+    color: #292B2D;
+}
+.if-letters span:nth-child(1) {
+    left: 16.1%;
+    top: 12.4%;
+}
+.if-letters span:nth-child(2) {
+    left: 22.2%;
+    top: 25.5%;
+}
+.if-letters span:nth-child(3) {
+    left: 24%;
+    top: 36.9%;
+}
+.if-letters span:nth-child(4) {
+    left: 30.2%;
+    top: 44%;
+}
+.if-letters span:nth-child(5) {
+    left: 37.5%;
+    top: 52%;
+}
+/*почему*/
+.why-letters span {
+    translate: 0 -1.5vw;
+}
+.why-letters span:nth-child(1) {
+    left: 29.2%;
+    top: 14.6%;
+}
+.why-letters span:nth-child(2) {
+    left: 33.6%;
+    top: 23.4%;
+}
+.why-letters span:nth-child(3) {
+    left: 38.5%;
+    top: 34.7%;
+}
+.why-letters span:nth-child(4) {
+    left: 47.2%;
+    top: 41.2%;
+}
+.why-letters span:nth-child(5) {
+    left: 52.3%;
+    top: 50.9%;
+}
+.why-letters span:nth-child(6) {
+    left: 62.6%;
+    top: 57.2%;
+}
+/*зачем*/
+.reason-letters span:nth-child(1) {
+    left: 46.2%;
+    top: 12.2%;
+}
+.reason-letters span:nth-child(2) {
+    left: 53.6%;
+    top: 20.7%;
+}
+.reason-letters span:nth-child(3) {
+    left: 62.2%;
+    top: 25.9%;
+}
+.reason-letters span:nth-child(4) {
+    left: 69.4%;
+    top: 33%;
+}
+.reason-letters span:nth-child(5) {
+    left: 77.2%;
+    top: 33%;
+}
+/* Вопросительные знаки */
+.question-one,
+.question-two,
+.question-three {
+    position: absolute;
+    width: 2.7%;
+    height: auto;
+}
+.question-one {
+    top: 64.8%;
+    left: 41.8%;
+}
+.question-two {
+    top: 69%;
+    left: 69%;
+}
+.question-three {
+    top: 45.2%;
+    left: 82.6%;
+}
+/*прищепки*/
+.finish img[class^="clip-"] {
+    position: absolute;
+    width: 2.9%;
+    height: auto;
+    z-index: 2;
+}
+.clip-one {
+    left: 4.8%;
+    top: 9%;
+    transform: rotate(6deg);
+}
+.clip-two {
+    left: 16.9%;
+    top: 9.1%;
+    transform: rotate(-3deg);
+}
+.clip-three {
+    left: 30%;
+    top: 9.1%;
+    transform: rotate(-3deg);
+}
+.clip-four {
+    left: 47%;
+    top: 9%;
+    transform: rotate(0 deg);
+}
+.clip-five {
+    left: 89.7%;
+    top: 8.1%;
+    transform: rotate(-15deg);
+}
+/*завершение цикла*/
+.finish-title {
+    position: absolute;
+    bottom: 7%;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: "Old Soviet", sans-serif;
+    font-size: 9vw;
+    font-weight: 400;
+    line-height: 1;
+    color: #292B2D;
+    white-space: nowrap;
+    margin: 0;
+}
+/*финальные кружки*/
+.finish-circle-left,
+.finish-circle-right {
+    position: absolute;
+    width: 4.6%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #60769D;
+    bottom: 6.8%;
+}
+.finish-circle-left {
+    left: 2.5%;
+}
+.finish-circle-right {
+    right: 2.5%;
+}
