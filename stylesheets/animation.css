@@ -164,15 +164,39 @@
         transform: translateX(-50%);
     }
 }
-.finish-track {
-    animation: finish-scroll 15s infinite linear;
+/* Наполнение водой */
+.wash-left::before,
+.wash-right::before {
+    animation: water 5s ease-in-out infinite alternate;
 }
-@keyframes finish-scroll {
-    0% {
-        transform: translateX(0);
+@keyframes water {
+    from {
+        clip-path: inset(100% 0 0 0);
     }
-    100% {
-        transform: translateX(-50%);
+    to {
+        clip-path: inset(25% 0 0 0);
     }
-
+}
+/*движение букв под прищепками на компьютере*/
+.if-letters span:not(:first-child),
+.why-letters span:not(:first-child),
+.reason-letters span:not(:first-child) {
+    animation: drift linear both;
+    animation-timeline: scroll(root block);
+    animation-range: calc(100% - 800px) 100%;
+}
+/*на телефоне*/
+@keyframes mobile-drying {
+    0%, 100% {
+        transform: translate(0, 0);
+    }
+    25% {
+        transform: translate(-0.6vw, 0.8vw);
+    }
+    50% {
+        transform: translate(0.8vw, -0.5vw);
+    }
+    75% {
+        transform: translate(0.5vw, 0.6vw);
+    }
 }

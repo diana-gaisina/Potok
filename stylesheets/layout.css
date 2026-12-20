@@ -308,6 +308,12 @@ body {
     position: absolute;
     height: auto;
 }
+.wash-left,
+.wash-right {
+    position: absolute;
+    aspect-ratio: 1930 / 930;
+    background: url("images/wash.png") center / 100% 100% no-repeat;
+}
 .wash-left {
     width: 47%;
     left: 2%;
@@ -318,15 +324,25 @@ body {
     left: 51%;
     top: 45.8%;
 }
+.wash-left::before,
+.wash-right::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: url("images/wash-water.png") center / 100% 100% no-repeat;
+    clip-path: inset(100% 0 0 0);
+}
 .hand-left {
     width: 37.5%;
     left: 8.8%;
     top: 18%;
+    z-index: 2;
 }
 .hand-right {
     width: 32.7%;
     left: 61.2%;
     top: 27.4%;
+    z-index: 2;
 }
 /*Ежедневная стирка----------------------------------*/
 .daily {
@@ -764,6 +780,15 @@ body {
     border-radius: 3.5vw;
     overflow: hidden;
 }
+.release-toggle {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+    opacity: 0;
+    z-index: 2;
+    cursor: pointer;
+}
 .release p {
     position: absolute;
     left: 8.5%;
@@ -997,12 +1022,11 @@ body {
 .clip-three {
     left: 30%;
     top: 9.1%;
-    transform: rotate(-3deg);
 }
 .clip-four {
     left: 47%;
     top: 9%;
-    transform: rotate(0 deg);
+    transform: rotate(0deg);
 }
 .clip-five {
     left: 89.7%;
