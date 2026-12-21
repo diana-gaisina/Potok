@@ -1,17 +1,51 @@
-.letters span {
-    animation: drift linear both;
-    animation-timeline: scroll(root block);
-    animation-range: 0px 150px;
+/*перемещение букв*/
+.letters span,
+.if-letters span:not(:first-child),
+.why-letters span:not(:first-child),
+.reason-letters span:not(:first-child) {
+    --move-x: 2.5vw;
+    --move-y: -1.5vw;
+    animation: drift 4s ease-in-out infinite alternate;
+}
+.letters span:nth-child(2n),
+.finish span:nth-child(2n) {
+    --move-x: -2vw;
+    --move-y: 1.8vw;
+}
+.letters span:nth-child(3n),
+.finish span:nth-child(3n) {
+    --move-x: 1.2vw;
+    --move-y: 2vw;
+}
+.letters span:nth-child(5n),
+.finish span:nth-child(5n) {
+    --move-x: -1.5vw;
+    --move-y: -2.5vw;
 }
 @keyframes drift {
     from {
         transform: translate(0, 0);
     }
     to {
-        transform: translate(
-            random(element-scoped, -45px, 45px),
-            random(element-scoped, -40px, 40px)
-        );
+        transform: translate(var(--move-x), var(--move-y));
+    }
+}
+
+/* Движение при прокрутке, если браузер поддерживает эту возможность */
+@supports (animation-timeline: scroll()) and (animation-range: 0px 150px) {
+    .letters span {
+        animation: drift linear both;
+        animation-duration: auto;
+        animation-timeline: scroll(root block);
+        animation-range: 0px 150px;
+    }
+    .if-letters span:not(:first-child),
+    .why-letters span:not(:first-child),
+    .reason-letters span:not(:first-child) {
+        animation: drift linear both;
+        animation-duration: auto;
+        animation-timeline: scroll(root block);
+        animation-range: calc(100% - 800px) 100%;
     }
 }
 .marquee-track {
@@ -25,7 +59,7 @@
         transform: translateX(-50%);
     }
 }
-/*ежедневной стирка------------------ */
+/*ежедневная стирка------------------ */
 .moving-text {
     animation: washing 6s linear infinite;
 }
@@ -99,7 +133,7 @@
 #start-toggle:checked ~ .drum span {
     animation-play-state: paused;
 }
-/* Отжим буквы А */
+/*отжим буквы А*/
 .spin-letter p {
     animation: thin 2s infinite alternate;
 }
@@ -164,7 +198,7 @@
         transform: translateX(-50%);
     }
 }
-/* Наполнение водой */
+/*наполнение водой*/
 .wash-left::before,
 .wash-right::before {
     animation: water 5s ease-in-out infinite alternate;
@@ -176,14 +210,6 @@
     to {
         clip-path: inset(25% 0 0 0);
     }
-}
-/*движение букв под прищепками на компьютере*/
-.if-letters span:not(:first-child),
-.why-letters span:not(:first-child),
-.reason-letters span:not(:first-child) {
-    animation: drift linear both;
-    animation-timeline: scroll(root block);
-    animation-range: calc(100% - 800px) 100%;
 }
 /*на телефоне*/
 @keyframes mobile-drying {
